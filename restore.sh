@@ -67,7 +67,7 @@ else
 fi
 
 if [ -d "$DATA_DIR" ]; then
-    SAFETY_DIR="${DATA_DIR}_pre_restore_$(date +%s)"
+    SAFETY_DIR="${DATA_DIR}_pre_restore"
     echo "Moving current data to $SAFETY_DIR..."
     mv "$DATA_DIR" "$SAFETY_DIR"
 fi
